@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment Practice 11</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <p class="hero-tag">⚡ Assignment 11</p>
+        <h1>DOM <span>Manipulation</span><br />Practice Sheet</h1>
+        <p class="hero-sub">
+            12 interactive JavaScript DOM assignments covering DOM Manipulation, Event Handling, Dynamic UI, Forms,
+            Counters, Todo List, Image Gallery, Dark Mode, and Student Management using Vanilla JavaScript.
+        </p>
+    </header>
+
+    <main class="sheet">
+
+        <!-- Q1 -->
+        <section class="qcard" id="q1">
+            <div class="qtab"><span class="qnum">Q1</span><span class="qlevel easy">easy</span></div>
+            <h2>Change Heading Text</h2>
+            <p class="qtext">Click the button to update the heading below.</p>
+            <div class="demo">
+                <h1 id="q1-title" style="font-size:28px;">Welcome</h1>
+                <button id="q1-btn" class="btn">✏️ Update Heading</button>
+            </div>
+        </section>
+
+        <!-- Q2 -->
+        <section class="qcard" id="q2">
+            <div class="qtab"><span class="qnum">Q2</span><span class="qlevel easy">easy</span></div>
+            <h2>Change Background Color</h2>
+            <p class="qtext">Click the button to turn this box light blue.</p>
+            <div class="demo" id="q2-box">
+                <button id="q2-btn" class="btn">🎨 Change Color</button>
+            </div>
+        </section>
+
+        <!-- Q3 -->
+        <section class="qcard" id="q3">
+            <div class="qtab"><span class="qnum">Q3</span><span class="qlevel easy">easy</span></div>
+            <h2>Display Input Value</h2>
+            <p class="qtext">Type a name, hit Show, and it appears below.</p>
+            <div class="demo">
+                <div class="row">
+                    <input type="text" id="q3-username" class="input" placeholder="e.g. Ritik" />
+                    <button id="q3-btn" class="btn">👤 Show</button>
+                </div>
+                <p id="q3-output" class="output"></p>
+            </div>
+        </section>
+
+        <!-- Q4 -->
+        <section class="qcard" id="q4">
+            <div class="qtab"><span class="qnum">Q4</span><span class="qlevel easy">easy</span></div>
+            <h2>Hide and Show Text</h2>
+            <p class="qtext">Toggle the visibility of the message below.</p>
+            <div class="demo">
+                <p id="q4-message" style="font-size:18px; font-weight:600;">Hello World</p>
+                <button id="q4-btn" class="btn">👁️ Toggle</button>
+            </div>
+        </section>
+
+        <!-- Q5 -->
+        <section class="qcard" id="q5">
+            <div class="qtab"><span class="qnum">Q5</span><span class="qlevel medium">medium</span></div>
+            <h2>Add New List Item</h2>
+            <p class="qtext">Add "Banana" to the fruit list — keeps stacking.</p>
+            <div class="demo">
+                <ul id="q5-list">
+                    <li>Apple</li>
+                </ul>
+                <button id="q5-btn" class="btn">🍌 Add Fruit</button>
+            </div>
+        </section>
+
+        <!-- Q6 -->
+        <section class="qcard" id="q6">
+            <div class="qtab"><span class="qnum">Q6</span><span class="qlevel medium">medium</span></div>
+            <h2>Remove a Card</h2>
+            <p class="qtext">The Delete button removes the whole card, not just the text.</p>
+            <div class="demo">
+                <div class="card" id="q6-card">
+                    <h3>⚡ JavaScript</h3>
+                    <button class="btn btn-danger" id="q6-btn">Delete</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q7 -->
+        <section class="qcard" id="q7">
+            <div class="qtab"><span class="qnum">Q7</span><span class="qlevel medium">medium</span></div>
+            <h2>Counter App</h2>
+            <p class="qtext">Like a quantity selector — increment or decrement.</p>
+            <div class="demo">
+                <h1 id="q7-count" style="font-size:44px; margin:0;">0</h1>
+                <div class="row">
+                    <button id="q7-minus" class="btn btn-ghost" style="font-size:22px; padding:4px 18px;">−</button>
+                    <button id="q7-plus" class="btn" style="font-size:22px; padding:4px 18px;">+</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q8 -->
+        <section class="qcard" id="q8">
+            <div class="qtab"><span class="qnum">Q8</span><span class="qlevel medium">medium</span></div>
+            <h2>Live Character Counter</h2>
+            <p class="qtext">Counts characters as you type — like a tweet counter.</p>
+            <div class="demo">
+                <textarea id="q8-textarea" class="input" rows="3" placeholder="Start typing..."></textarea>
+                <p id="q8-count" class="output">Characters: 0</p>
+            </div>
+        </section>
+
+        <!-- Q9 -->
+        <section class="qcard" id="q9">
+            <div class="qtab"><span class="qnum">Q9</span><span class="qlevel hard">hard</span></div>
+            <h2>Todo List</h2>
+            <p class="qtext">Add a task, it appears in the list, and the input clears.</p>
+            <div class="demo">
+                <div class="row">
+                    <input type="text" id="q9-input" class="input" placeholder="Learn JavaScript" />
+                    <button id="q9-btn" class="btn">➕ Add</button>
+                </div>
+                <ul id="q9-list" class="bullet-list"></ul>
+            </div>
+        </section>
+
+        <!-- Q10 -->
+        <section class="qcard" id="q10">
+            <div class="qtab"><span class="qnum">Q10</span><span class="qlevel hard">hard</span></div>
+            <h2>Image Gallery</h2>
+            <p class="qtext">Click Next to cycle through slides — loops back around.</p>
+            <div class="demo">
+                <div id="q10-image" class="fake-img">Slide 1</div>
+                <button id="q10-btn" class="btn">⏩ Next</button>
+            </div>
+        </section>
+
+        <!-- Q11 -->
+        <section class="qcard" id="q11">
+            <div class="qtab"><span class="qnum">Q11</span><span class="qlevel hard">hard</span></div>
+            <h2>Dark Mode Toggle</h2>
+            <p class="qtext">Flips the entire page between light and dark.</p>
+            <div class="demo">
+                <button id="q11-btn" class="btn">🌙 Dark Mode</button>
+            </div>
+        </section>
+
+        <!-- Q12 -->
+        <section class="qcard" id="q12">
+            <div class="qtab"><span class="qnum">Q12</span><span class="qlevel hard">hard</span></div>
+            <h2>Mini Student Manager</h2>
+            <p class="qtext">Add students with a name and course, delete any, total updates live.</p>
+            <div class="demo">
+                <div class="row">
+                    <input type="text" id="q12-name" class="input" placeholder="Name" />
+                    <input type="text" id="q12-course" class="input" placeholder="Course" />
+                    <button id="q12-btn" class="btn">🎓 Add Student</button>
+                </div>
+                <div id="q12-students" class="student-grid"></div>
+                <p id="q12-total" class="output">Total Students: 0</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="foot">
+        ✦ JavaScript Assignment Practice 11 • Built by Ravsaheb Vagre ✦
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
